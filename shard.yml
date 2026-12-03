@@ -1,0 +1,11 @@
+name: kino-hw
+version: 0.1.0
+
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
+
+description: Shared raw video Frame interchange (NV12/I420/RGBA8) and direct Crystal FFI hardware video encode/decode (VideoToolbox, VA-API, Media Foundation) for Kino shards
+
+crystal: ">= 1.19.1"
+
+license: MIT
